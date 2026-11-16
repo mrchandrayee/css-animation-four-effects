@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#000000">
+  <title>CSS Animation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <h1>CSS Animation</h1>
+
+    <section class="animation-list" aria-label="CSS animation examples">
+      <article class="animation-card">
+        <div class="preview">
+          <div class="balls" aria-label="Two bouncing orange balls">
+            <span></span><span></span>
+          </div>
+        </div>
+        <div class="details">
+          <h2>1. Bouncing Ball</h2>
+          <div class="code-row">
+            <code>animation: bounce 1s infinite;</code>
+            <button class="copy" type="button" aria-label="Copy bouncing ball CSS">Copy</button>
+          </div>
+          <pre class="full-code"><code>.ball {
+  animation: bounce 1s infinite;
+}
+
+@keyframes bounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-28px);
+  }
+}</code></pre>
+        </div>
+      </article>
+
+      <article class="animation-card">
+        <div class="preview">
+          <div class="wave" aria-label="Wave text">
+            <span>W</span><span>A</span><span>V</span><span>E</span>
+          </div>
+        </div>
+        <div class="details">
+          <h2>2. Wave Text</h2>
+          <div class="code-row">
+            <code>animation-delay: 0.1s;</code>
+            <button class="copy" type="button" aria-label="Copy wave text CSS">Copy</button>
+          </div>
+          <pre class="full-code"><code>.wave span {
+  display: inline-block;
+  animation: wave 1s ease-in-out infinite;
+}
+
+.wave span:nth-child(2) {
+  animation-delay: 0.1s;
+}
+.wave span:nth-child(3) {
+  animation-delay: 0.2s;
+}
+.wave span:nth-child(4) {
+  animation-delay: 0.3s;
+}
+
+@keyframes wave {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-12px); }
+}</code></pre>
+        </div>
+      </article>
+
+      <article class="animation-card">
+        <div class="preview">
+          <div class="rotating-square" aria-label="Rotating blue square"></div>
+        </div>
+        <div class="details">
+          <h2>3. Rotating Square</h2>
+          <div class="code-row">
+            <code>animation: rotate 2s infinite;</code>
+            <button class="copy" type="button" aria-label="Copy rotating square CSS">Copy</button>
+          </div>
+          <pre class="full-code"><code>.square {
+  width: 30px;
+  height: 30px;
+  background: #00baff;
+  animation: rotate 2s infinite;
+}
+
+@keyframes rotate {
+  to {
+    transform: rotate(360deg);
+  }
+}</code></pre>
+        </div>
+      </article>
+
+      <article class="animation-card">
+        <div class="preview">
+          <div class="heart" aria-label="Pulsating red heart">❤️</div>
+        </div>
+        <div class="details">
+          <h2>4. Heart Beat</h2>
+          <div class="code-row">
+            <code>animation: beat 1s infinite;</code>
+            <button class="copy" type="button" aria-label="Copy heart beat CSS">Copy</button>
+          </div>
+          <pre class="full-code"><code>.heart {
+  animation: beat 1s infinite;
+}
+
+@keyframes beat {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.25);
+  }
+}</code></pre>
+        </div>
+      </article>
+    </section>
+    <p class="hint">Four CSS animation examples · Scroll the panel to explore · Copy the complete CSS for each effect</p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
